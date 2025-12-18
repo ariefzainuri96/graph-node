@@ -1,0 +1,18 @@
+type Block @entity(immutable: true) {
+  id: ID!
+  number: BigInt!
+  hash: Bytes!
+}
+
+type Block2 @entity(immutable: true) {
+  id: ID!
+  number: BigInt!
+  hash: Bytes!
+  testMessage: String
+}
+
+type Block3 @entity(immutable: true) {
+  id: Bytes!
+  number: BigInt!
+  testMessage: String
+}
